@@ -35,7 +35,7 @@ To keep learning, building, experimenting, and gradually grow into a skilled sof
 <div align="center">
 
 <!-- STREAK:START -->
-<img src="./profile/streak.svg?v=eb0a0e23fca49ff2" height="210" alt="GitHub contribution streak"/>
+<img src="./profile/streak.svg?v=1dafc305f0e1849e" height="210" alt="GitHub contribution streak"/>
 <!-- STREAK:END -->
 
 </div>
